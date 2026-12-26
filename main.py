@@ -1,4 +1,4 @@
-"""Grilled cheese one-liner, 200 gate, bread/cheese/fat/low-slow/trick. Stdlib only; writes entry.txt."""
+"""Grilled cheese one-liner, 200 gate: bread, cheese, fat, low-and-slow, trick. Stdlib only; writes entry.txt."""
 import os
 from pathlib import Path
 
